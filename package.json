@@ -1,0 +1,12 @@
+{
+  "name": "remote-cam-relay",
+  "version": "1.0.0",
+  "description": "Relay server untuk aplikasi kamera jarak jauh milik sendiri",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.17.0"
+  }
+}
